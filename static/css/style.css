@@ -1,0 +1,30 @@
+body{
+    background-color: #E50914;
+}
+.form-control{
+    width:80%
+
+}
+
+.form-floating{
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-left: 150px;
+    margin-left: 200px;
+}
+.div{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.div .div1 img{
+
+    margin-left: 350px;   
+    border: 2px solid black;
+    border-radius: 15%;
+    
+}
+.div .div2 img{
+    margin-right: 10px;
+}
